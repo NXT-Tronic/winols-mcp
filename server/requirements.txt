@@ -1,0 +1,3 @@
+# Official MCP Python SDK. Pin/adjust if winols_mcp_server.py's server-bootstrap block
+# (see the bottom of that file) needs adjusting for the version you install.
+mcp>=1.0.0
